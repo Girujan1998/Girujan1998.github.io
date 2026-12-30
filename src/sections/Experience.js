@@ -5,7 +5,7 @@ const EXPERIENCE = [
     role: 'Software Developer',
     company: 'Flintbridge Software',
     period: 'Dec 2026 — Present',
-    location: 'Remote',
+    location: 'Remote, Canada',
     highlights: [
       'Automated 9 report sections per vehicle search using TypeScript, React Router, and 8+ data sources',
       'Eliminated repeat recall and complaint API calls by bulk-loading about 32,000 records into D1 (SQLite)',
@@ -19,7 +19,7 @@ const EXPERIENCE = [
     company: 'Outlier AI',
     period: 'Jan 2025 — Present',
     type: 'Contract',
-    location: 'Remote',
+    location: 'Remote, Canada',
     highlights: [
       'Verified AI-generated Python and JavaScript outputs against project rubrics, achieving 95%+ agreement with quality standards',
       'Documented correctness, technical reasoning, and requirements issues across 5+ categories of technical outputs',
