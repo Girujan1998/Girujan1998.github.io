@@ -2,6 +2,34 @@ import './Experience.css';
 
 const EXPERIENCE = [
   {
+    role: 'Software Developer',
+    company: 'Flintbridge Software',
+    period: 'Dec 2026 — Present',
+    location: 'Remote',
+    highlights: [
+      'Automated 9 report sections per vehicle search using TypeScript, React Router, and 8+ data sources',
+      'Eliminated repeat recall and complaint API calls by bulk-loading about 32,000 records into D1 (SQLite)',
+      'Reused Claude summaries after Stripe payment verification to avoid AI charges on repeat reports',
+      'Identified 3 prelaunch defects using 250+ unit and Playwright tests isolated from external APIs in Docker',
+    ],
+    stack: ['TypeScript', 'React Router', 'Cloudflare D1', 'SQLite', 'Claude', 'Stripe', 'Playwright', 'Docker'],
+  },
+  {
+    role: 'AI Evaluation Engineer',
+    company: 'Outlier AI',
+    period: 'Jan 2025 — Present',
+    type: 'Contract',
+    location: 'Remote',
+    highlights: [
+      'Verified AI-generated Python and JavaScript outputs against project rubrics, achieving 95%+ agreement with quality standards',
+      'Documented correctness, technical reasoning, and requirements issues across 5+ categories of technical outputs',
+      'Investigated technical outputs by reading code, identifying issues, and validating expected behaviour to determine whether proposed solutions correctly address the task',
+      'Reviewed AI-generated images, videos, and other content for accuracy, consistency, and alignment with project requirements',
+      'Worked across different technical domains and unfamiliar problem spaces, quickly understanding requirements and carefully verifying work before making final assessments',
+    ],
+    stack: ['Python', 'JavaScript', 'Code Review'],
+  },
+  {
     role: 'Full Stack Developer',
     company: 'Arctic Wolf',
     period: 'Sep 2022 — Dec 2022',
